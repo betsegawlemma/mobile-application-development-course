@@ -34,7 +34,7 @@ them.
 - **code generation** — A tool (`build_runner`) that writes Dart code, such as `*.g.dart` and `*.freezed.dart` files, from your annotations. ([week 5](../weeks/week05-state-architecture/README.md#key-terms))
 - **collected (data)** — In a store's data-safety form, data that leaves the phone. (week 14)
 - **collection** — A group of documents, such as `lost_found`. (week 10)
-- **companion** — The class drift generates for inserts and updates, in which every field is optional. (week 8)
+- **companion** — The class drift generates for inserts and updates, in which every field is optional. ([week 8](../weeks/week08-persistence/README.md#key-terms))
 - **consent** — The user's agreement, asked before their text is sent off the device. (week 13)
 - **constraints** — The minimum and maximum width and height that a parent gives its child. ([week 3](../weeks/week03-layout/README.md#key-terms))
 - **continuous integration (CI)** — A server that runs the team's checks on a clean machine for every push. (week 12)
@@ -47,7 +47,7 @@ them.
 
 - **data-safety form** — The store's questions about what the app collects, why, where it is stored and how to delete it; the answers must match the code. (week 14)
 - **deep link** — An address that opens a screen inside the app directly, for example from a browser, an email or a QR code. ([week 4](../weeks/week04-navigation/README.md#key-terms))
-- **default value** — The value a read returns when nothing is stored yet. (week 8)
+- **default value** — The value a read returns when nothing is stored yet. ([week 8](../weeks/week08-persistence/README.md#key-terms))
 - **denormalise** — Store a copy of a value (such as the author's name) in each document that shows it, so a list needs no second read. (week 10)
 - **dependency rule** — Presentation depends on data, data depends on domain, never the other way round. ([week 5](../weeks/week05-state-architecture/README.md#key-terms))
 - **derived provider** — A provider that computes its value from other providers, such as a sorted copy of a list. ([week 5](../weeks/week05-state-architecture/README.md#key-terms))
@@ -89,7 +89,7 @@ them.
 
 ## G
 
-- **generated code** — Code that a tool such as `build_runner` writes from your annotations; you read it but do not edit it. (week 8)
+- **generated code** — Code that a tool such as `build_runner` writes from your annotations; you read it but do not edit it. ([week 8](../weeks/week08-persistence/README.md#key-terms))
 - **generic** — A class or function with a type parameter, such as `<T>`. ([week 2](../weeks/week02-dart-widgets/README.md#key-terms))
 - **gesture arena** — The place where recognisers that want the same pointer compete until one wins. ([week 7](../weeks/week07-interactivity/README.md#key-terms))
 - **gesture recogniser** — An object that turns pointer events into one gesture, such as a tap or a drag. ([week 7](../weeks/week07-interactivity/README.md#key-terms))
@@ -121,25 +121,25 @@ them.
 - **`IntegrationTestWidgetsFlutterBinding`** — The binding that lets a `testWidgets` test run inside the real app on a device. (week 12)
 - **interceptor** — Code that dio runs on every request, response and error, for example to log them or to add a token. (week 9)
 - **invented API** — A class, method or parameter that an assistant names but that does not exist in the package version you use. (week 13)
-- **ISO-8601** — The standard text form of a date and time, such as `2026-10-02T14:05:00.000Z`. (week 8)
+- **ISO-8601** — The standard text form of a date and time, such as `2026-10-02T14:05:00.000Z`. ([week 8](../weeks/week08-persistence/README.md#key-terms))
 - **iterable** — A sequence you can loop over; `where` and `map` return a lazy one. ([week 1](../weeks/week01-intro-dart/README.md#key-terms))
 
 ## J
 
 - **job** — A group of steps that runs on one machine (a *runner*). (week 12)
-- **JSON** — A text format with objects, arrays, strings, numbers, booleans and `null`. (week 8)
+- **JSON** — A text format with objects, arrays, strings, numbers, booleans and `null`. ([week 8](../weeks/week08-persistence/README.md#key-terms))
 
 ## K
 
 - **key** — An identity for a widget that tells Flutter which element and state belong to it when a list changes. ([week 7](../weeks/week07-interactivity/README.md#key-terms))
 - **keystore** — The file that holds the private key that signs every release; the same key must sign every update. (week 14)
-- **key–value storage** — Storage that keeps one value under one name, such as `shared_preferences`. (week 8)
+- **key–value storage** — Storage that keeps one value under one name, such as `shared_preferences`. ([week 8](../weeks/week08-persistence/README.md#key-terms))
 
 ## L
 
 - **lifecycle callback** — A `State` method Flutter calls at a fixed moment: `initState`, `didChangeDependencies`, `build`, `didUpdateWidget`, `dispose`. ([week 2](../weeks/week02-dart-widgets/README.md#key-terms))
 - **line coverage** — The share of code lines that the tests ran. (week 12)
-- **locale** — The language and region that decide how dates and numbers are written. (week 8)
+- **locale** — The language and region that decide how dates and numbers are written. ([week 8](../weeks/week08-persistence/README.md#key-terms))
 - **locale fallback** — The language the app uses when the device's language is not supported. (week 14)
 - **location service** — The device-wide setting that switches location on or off, separate from the app's permission. (week 11)
 - **loose constraint** — The minimum is 0, so the child may be smaller than the maximum. ([week 3](../weeks/week03-layout/README.md#key-terms))
@@ -150,7 +150,7 @@ them.
 - **magnitude** — The length of a reading as a vector, √(x² + y² + z²). (week 11)
 - **main axis / cross axis** — For a `Row`, horizontal / vertical; for a `Column`, vertical / horizontal. ([week 3](../weeks/week03-layout/README.md#key-terms))
 - **matcher** — The second argument of `expect`, which says what the value must be, such as `isNull` or `contains('x')`. ([week 6](../weeks/week06-testing-1/README.md#key-terms))
-- **migration** — The code that changes an existing database from an old schema to the new one without losing its data. (week 8)
+- **migration** — The code that changes an existing database from an old schema to the new one without losing its data. ([week 8](../weeks/week08-persistence/README.md#key-terms))
 - **mixin** — A group of methods and fields that a class adds with `with`. ([week 2](../weeks/week02-dart-widgets/README.md#key-terms))
 - **mock** — A replacement that returns what the test tells it to and records how it was called (`mocktail`). ([week 6](../weeks/week06-testing-1/README.md#key-terms))
 - **`mounted`** — True while the `State` is in the tree; check it after an `await`. ([week 2](../weeks/week02-dart-widgets/README.md#key-terms))
@@ -184,7 +184,7 @@ them.
 - **`PermissionBlockedException`** — The app's exception for a permanently refused permission; the screen answers it with *Open settings*. (week 11)
 - **placeholder** — A named gap in a message, such as `{title}`, filled in by the code. (week 14)
 - **pointer event** — One raw touch event: down, move or up, with a position. ([week 7](../weeks/week07-interactivity/README.md#key-terms))
-- **primary key** — The column whose value is different in every row, such as a note's id. (week 8)
+- **primary key** — The column whose value is different in every row, such as a note's id. ([week 8](../weeks/week08-persistence/README.md#key-terms))
 - **privacy policy** — A text for users that says what the app collects, why, where it is stored, and how to delete it. (week 14)
 - **profile build** — A build that is optimised like a release build but can still be measured with DevTools. (week 12)
 - **prompt injection** — Text in the data (a note, a web page) that tries to give the model new instructions. (week 13)
@@ -195,7 +195,7 @@ them.
 
 ## Q
 
-- **query** — A statement that reads or changes rows: select, insert, update or delete. (week 8)
+- **query** — A statement that reads or changes rows: select, insert, update or delete. ([week 8](../weeks/week08-persistence/README.md#key-terms))
 - **query parameter** — A `name=value` pair after the `?` in an address. ([week 4](../weeks/week04-navigation/README.md#key-terms))
 
 ## R
@@ -203,7 +203,7 @@ them.
 - **rebuild** — Flutter calling a widget's `build` method again. (week 12)
 - **red / green / refactor** — The three steps of TDD: the test fails, the test passes, the code is improved while the tests still pass. ([week 6](../weeks/week06-testing-1/README.md#key-terms))
 - **redirect** — A function in `go_router` that runs before every navigation and can send the user to another location. (week 10)
-- **relational database** — Data in tables with rows and columns, queried with SQL; SQLite on a phone. (week 8)
+- **relational database** — Data in tables with rows and columns, queried with SQL; SQLite on a phone. ([week 8](../weeks/week08-persistence/README.md#key-terms))
 - **repository** — A class behind an interface that hides where the data comes from. ([week 5](../weeks/week05-state-architecture/README.md#key-terms))
 - **`request.auth`** — Who sends the request; `null` when signed out. (week 10)
 - **`request.resource.data`** — The document as it will be after the write. (week 10)
@@ -218,21 +218,21 @@ them.
 
 ## S
 
-- **schema** — The tables and columns of a database. (week 8)
-- **schema version** — The number of the schema; the app compares it with the number stored in the database file. (week 8)
+- **schema** — The tables and columns of a database. ([week 8](../weeks/week08-persistence/README.md#key-terms))
+- **schema version** — The number of the schema; the app compares it with the number stored in the database file. ([week 8](../weeks/week08-persistence/README.md#key-terms))
 - **screen reader** — Software that reads the screen aloud and lets the user act on it with gestures; on Android, TalkBack. (week 14)
 - **sealed class** — A class whose subtypes are all in the same file, so a `switch` over it can be checked for missing cases. ([week 2](../weeks/week02-dart-widgets/README.md#key-terms), week 9)
 - **security rule** — A condition on the server that allows or denies each read and write. (week 10)
 - **semantics label** — The text a screen reader reads for a widget. ([week 7](../weeks/week07-interactivity/README.md#key-terms))
 - **semantics tree** — The description of the screen that Flutter gives a screen reader: labels, roles and actions. (week 14)
 - **sensor stream** — A `Stream` of readings from a sensor, many per second. (week 11)
-- **serialisation** — Turning an object into text or bytes that can be stored or sent, and back. (week 8)
+- **serialisation** — Turning an object into text or bytes that can be stored or sent, and back. ([week 8](../weeks/week08-persistence/README.md#key-terms))
 - **`setState`** — Tells Flutter that the `State` changed, so `build()` runs again. ([week 2](../weeks/week02-dart-widgets/README.md#key-terms))
 - **severity** — How much a problem stops a user: blocks use, makes use harder, or minor. (week 14)
 - **shell** — The frame that stays on screen around several sections, here the app bar, the drawer and the bottom bar. ([week 4](../weeks/week04-navigation/README.md#key-terms))
 - **sideloading** — Installing an APK directly, not from a store, after allowing "install unknown apps". (week 14)
 - **silent replacement** — Changing the user's own text to the model's output without the user choosing it. (week 13)
-- **snapshot** — The state of a future that `FutureBuilder` passes to its builder: waiting, with data, or with an error. (week 8)
+- **snapshot** — The state of a future that `FutureBuilder` passes to its builder: waiting, with data, or with an error. ([week 8](../weeks/week08-persistence/README.md#key-terms))
 - **`snapshots()`** — The method that returns a query as a stream: the current documents at once, then a new list on every change. (week 10)
 - **`State`** — The object that keeps a `StatefulWidget`'s changing values between rebuilds. ([week 2](../weeks/week02-dart-widgets/README.md#key-terms))
 - **`StatefulShellRoute.indexedStack`** — The `go_router` shell that keeps every branch in the tree, hidden or shown. (week 11)
@@ -266,7 +266,7 @@ them.
 
 - **unbounded** — The maximum is infinity; the child can be as large as it wants in that direction. ([week 3](../weeks/week03-layout/README.md#key-terms))
 - **unit test** — A test of one function or class in plain Dart, with no widgets and no device. ([week 1](../weeks/week01-intro-dart/README.md#key-terms), [week 6](../weeks/week06-testing-1/README.md#key-terms))
-- **upsert** — Insert a row, or replace it when a row with the same primary key exists. (week 8)
+- **upsert** — Insert a row, or replace it when a row with the same primary key exists. ([week 8](../weeks/week08-persistence/README.md#key-terms))
 - **usage description** — The sentence in `Info.plist` that iOS shows in the permission dialog; without it the app crashes. (week 11)
 
 ## V
