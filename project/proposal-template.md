@@ -96,8 +96,8 @@ and what you will do about each.*
 
 ## 11. Milestone plan
 
-*Which user stories will be complete at Milestone 1 (week 6), Milestone 2
-(week 10) and the final submission (week 14)? Milestone 1 should contain
+*Which user stories will be complete at Milestone 1 (27 November), Milestone 2
+(18 December) and the final submission (30 December)? Milestone 1 should contain
 all screens with navigation and in-memory state; Milestone 2 should
 contain real data.*
 

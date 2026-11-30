@@ -1,6 +1,6 @@
 # Project presentation
 
-**When:** week 15 · **Length:** 12 minutes plus 5 minutes of questions ·
+**When:** Monday 4 and Tuesday 5 January 2027 · **Length:** 12 minutes plus 5 minutes of questions ·
 **Weight:** 15 % of the project mark
 
 ## Format

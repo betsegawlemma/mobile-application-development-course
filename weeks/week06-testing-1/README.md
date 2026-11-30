@@ -27,7 +27,7 @@ By the end of this week you can:
 - Read *Testing Flutter apps* (overview): https://docs.flutter.dev/testing/overview
 - Read *An introduction to widget testing*:
   https://docs.flutter.dev/cookbook/testing/widget/introduction
-- Milestone 1 is due at the end of this week; its rubric includes tests.
+- Milestone 1 is due on Friday 27 November 2026, at the end of next week; its rubric includes tests.
 
 ---
 

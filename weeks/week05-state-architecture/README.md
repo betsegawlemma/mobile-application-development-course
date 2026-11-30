@@ -29,7 +29,7 @@ By the end of this week you can:
 - Read *State management: introduction* and *Ephemeral vs app state*:
   https://docs.flutter.dev/data-and-backend/state-mgmt/intro
 - Skim Riverpod *Getting started* and *Providers*: https://riverpod.dev
-- Milestone 1 (after week 6) will be reviewed against this week's
+- Milestone 1 (due Friday 27 November 2026) will be reviewed against this week's
   architecture. Read `project/milestones.md`.
 
 ---

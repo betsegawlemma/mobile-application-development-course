@@ -441,8 +441,8 @@ Two TA checkpoints: after task 3 and after task 5.
 ## The group project
 
 - Groups of **four** — formed by end of week 2
-- Proposal due **week 3**: title, problem, users, 5–8 user stories
-- Milestones after weeks 6 and 10; submission week 14; presentations week 15
+- Proposal due **Sunday 8 November 2026**: title, problem, users, 5–8 user stories
+- Milestones on 27 November and 18 December; submission 30 December; presentations 4 and 5 January
 - 30 % of your mark — see `project/README.md`
 
 Start thinking now: which app would *you* want on your phone?

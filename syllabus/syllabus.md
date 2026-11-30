@@ -5,7 +5,7 @@
 | **Programme** | B.Sc. in Computer Science, Addis Ababa University |
 | **Course code** | TBD |
 | **Instructor** | Betsegaw Lemma — betsegawlemma@gmail.com |
-| **Term** | From the week of 21 September 2026; 14 teaching weeks, presentations in the week of 18 January 2027 (dates in `schedule.md`) |
+| **Term** | From the week of 21 September 2026; 14 topic weeks, taught by 29 December 2026 (weeks 11 and 13, and weeks 12 and 14, share a calendar week); final submission on 30 December 2026; presentations on 4 and 5 January 2027 (dates in `schedule.md`) |
 | **Contact hours** | 2 h lecture + 3 h lab per week |
 | **Prerequisites** | Introductory programming, data structures |
 | **Materials** | https://betsegawlemma.github.io/mobile-application-development-course/ |
@@ -72,7 +72,7 @@ course outcome to its assessment: `coverage-matrix.md`.
 | Component | Weight | When |
 |---|---|---|
 | Mid exam | 30 % | Week 8 — covers weeks 1–7 |
-| Group project | 30 % | Proposal wk 3 · M1 wk 6 · M2 wk 10 · Submission wk 14 · Presentation wk 15 |
+| Group project | 30 % | Proposal 8 Nov · M1 27 Nov · M2 18 Dec · Submission 30 Dec · Presentations 4 and 5 Jan |
 | Final exam | 40 % | Exam period — covers weeks 1–14, including week 8 |
 
 Both exams are on paper and closed book, with a one-page API reference

@@ -11,18 +11,26 @@ date is the Monday of that teaching week.
 | 3 | 26 Oct 2026 | Layout and common widgets | Static Events and Profile screens | — |
 | 4 | 2 Nov 2026 | Navigation | Wire all screens | **Project proposal** (Sun 8 Nov 2026) |
 | 5 | 9 Nov 2026 | State management & architecture | Riverpod refactor | — |
-| 6 | 16 Nov 2026 | Testing I | Tests for notes feature | **Milestone 1** (Fri 20 Nov 2026) |
-| 7 | 23 Nov 2026 | Interactivity | Gestures, forms | — |
+| 6 | 16 Nov 2026 | Testing I | Tests for notes feature | — |
+| 7 | 23 Nov 2026 | Interactivity | Gestures, forms | **Milestone 1** (Fri 27 Nov 2026) |
 | 8 | 30 Nov 2026 | Local persistence | Persist notes (light lab) | **Mid exam** (weeks 1–7) |
 | 9 | 7 Dec 2026 | Networking / REST | Events feed via REST backend | — |
 | 10 | 14 Dec 2026 | Firebase | Lost-and-found with Auth + Firestore | **Milestone 2** (Fri 18 Dec 2026) |
 | 11 | 21 Dec 2026 | Device features | Photo, location, sensors | — |
+| 13 | 21 Dec 2026 | Responsible AI | AI summary feature + reflection | — |
 | 12 | 28 Dec 2026 | Testing II, CI, quality | Integration/golden tests, CI | — |
-| 13 | 4 Jan 2027 | Responsible AI | AI summary feature + reflection | — |
-| 14 | 11 Jan 2027 | Release, accessibility, i18n | Signed build, a11y audit | **Project submission** (Fri 15 Jan 2027) |
-| 15 | 18 Jan 2027 | — | — | **Project presentations** |
+| 14 | 28 Dec 2026 | Release, accessibility, i18n | Signed build, a11y audit | **Project submission** (Wed 30 Dec 2026) |
+| — | 4 Jan 2027 | — | — | **Project presentations** (Mon 4 and Tue 5 Jan 2027) |
+
+**Weeks 11 to 14.** The four topics are taught in two calendar weeks. In
+the week of 21 December, week 11 and week 13 each have a lecture and a lab;
+in the week of 28 December, week 12 and week 14 do the same, so each of
+these two calendar weeks has two lectures and two labs. The week numbers
+name the topics and the folders in `weeks/`; they are not calendar weeks.
+Device and AI features come first because the final submission needs them.
+Continuous integration, release and accessibility come last because they
+check work that already exists.
 
 Public holidays: check each week against the university calendar. Ethiopian
-Christmas (Genna, 7 January) falls in week 13 and Epiphany (Timket,
-19 January) in week 15; confirm the dates for this year and move any lab
-or presentation that falls on them.
+Christmas (Genna, 7 January) falls after the last presentation day;
+confirm that 4 and 5 January are working days for this year.

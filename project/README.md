@@ -10,13 +10,12 @@ each week's topic as it is taught.
 |---|---|---|
 | Group registration | End of week 2 | — |
 | [Proposal](proposal-template.md) | Sunday 8 November 2026 (week 4) | 10 % |
-| [Milestone 1](milestones.md#milestone-1--screens-navigation-state) — screens, navigation, state | End of week 6 | 15 % |
-| [Milestone 2](milestones.md#milestone-2--data-backend-tests) — data, backend, tests | End of week 10 | 15 % |
-| Final submission | End of week 14 | 45 % |
-| [Presentation](presentation-guidelines.md) | Week 15 | 15 % |
+| [Milestone 1](milestones.md#milestone-1--screens-navigation-state) — screens, navigation, state | Friday 27 November 2026 (end of week 7) | 15 % |
+| [Milestone 2](milestones.md#milestone-2--data-backend-tests) — data, backend, tests | Friday 18 December 2026 (end of week 10) | 15 % |
+| Final submission | Wednesday 30 December 2026 | 45 % |
+| [Presentation](presentation-guidelines.md) | Monday 4 and Tuesday 5 January 2027 | 15 % |
 
-Exact dates are in `../syllabus/schedule.md` once the term calendar is
-published.
+Exact dates are in `../syllabus/schedule.md`.
 
 ## Registration and submission
 

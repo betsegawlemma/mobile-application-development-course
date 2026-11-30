@@ -500,7 +500,7 @@ Checkpoint A after task 4, Checkpoint B after task 8, then the exit task.
 
 - Read: *State management* introduction (docs.flutter.dev/data-and-backend/state-mgmt/intro)
   and the Riverpod *Getting started* page (riverpod.dev)
-- Milestone 1 is due after week 6 — plan your screens now
+- Milestone 1 is due on 27 November 2026 — plan your screens now
 
 ---
 

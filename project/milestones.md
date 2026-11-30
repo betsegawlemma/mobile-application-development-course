@@ -19,7 +19,7 @@ The milestone also includes an `AI_USAGE.md` (template in
 
 ## Milestone 1 — screens, navigation, state
 
-**Due:** end of week 6 · **Tag:** `m1`
+**Due:** Friday 27 November 2026 (end of week 7) · **Tag:** `m1`
 
 ### Deliverables
 - Feature-first project structure (`lib/core`, `lib/features/<feature>/{domain,data,presentation}`).
@@ -44,7 +44,7 @@ The milestone also includes an `AI_USAGE.md` (template in
 
 ## Milestone 2 — data, backend, tests
 
-**Due:** end of week 10 · **Tag:** `m2`
+**Due:** Friday 18 December 2026 (end of week 10) · **Tag:** `m2`
 
 ### Deliverables
 - Local persistence working (drift or shared_preferences as appropriate).
@@ -103,7 +103,7 @@ of feedback for each member.
 
 ## Final submission
 
-**Due:** end of week 14 · **Tag:** `final`
+**Due:** Wednesday 30 December 2026 · **Tag:** `final`
 
 See `rubric.md`. In addition to the milestone content:
 
