@@ -363,7 +363,7 @@ that can run it.
 The final exam covers weeks 1–14 and adds design questions (Part F): you
 choose between options, for example a storage option, a permission flow or
 an AI feature, and justify the choice. `../../syllabus/exams.md` has the
-blueprint, the one-page API reference sheet, a sample mid-exam paper and a
+blueprint, the one-page API reference sheet, sample questions and a
 sample design question with answers. Practise them on paper, without an
 assistant.
 

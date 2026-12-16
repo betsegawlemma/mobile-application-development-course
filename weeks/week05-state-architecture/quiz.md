@@ -2,7 +2,7 @@
 
 Answer on paper, without running code and before you open the answers or
 any tool. Then open each answer to check. Item 11 is marked as an
-exam-style question: it has the form of Part B of the mid exam
+exam-style question: it has the form of Part B of the final exam
 (`syllabus/exams.md`).
 
 **1.** Classify each as ephemeral or app state: (a) the text in a search

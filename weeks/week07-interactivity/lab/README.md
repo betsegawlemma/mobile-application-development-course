@@ -473,7 +473,7 @@ task without a commit costs 1 of the 10 rubric points (see
 
 ## Before the next lab
 
-- The **mid exam** is in week 8. It covers weeks 1–7 (see
+- The **mid exam** is in week 8. It covers weeks 1–8 (see
   `syllabus/exams.md`).
 - The week 8 lab needs an **Android emulator or a phone**. The app no
   longer runs in Chrome from week 8. Make sure that `flutter run` works on

@@ -1,8 +1,8 @@
 # Week 8 quiz — self-check
 
 Answer on paper, without running code and before you open the answers or
-any tool. Then open each answer to check. Week 8 is examined in the final
-exam, not the mid exam. Item 13 is marked as an exam-style question: it
+any tool. Then open each answer to check. Week 8 is examined in the mid
+exam and in the final exam. Item 13 is marked as an exam-style question: it
 has the form of the writing part of the final exam (`syllabus/exams.md`).
 
 **1.** Which storage would you choose for: (a) whether the user has seen

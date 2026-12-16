@@ -13,7 +13,7 @@ date is the Monday of that teaching week.
 | 5 | 9 Nov 2026 | State management & architecture | Riverpod refactor | — |
 | 6 | 16 Nov 2026 | Testing I | Tests for notes feature | — |
 | 7 | 23 Nov 2026 | Interactivity | Gestures, forms | **Milestone 1** (Fri 27 Nov 2026) |
-| 8 | 30 Nov 2026 | Local persistence | Persist notes (light lab) | **Mid exam** (weeks 1–7) |
+| 8 | 30 Nov 2026 | Local persistence | Persist notes (light lab) | **Mid exam** (weeks 1–8) |
 | 9 | 7 Dec 2026 | Networking / REST | Events feed via REST backend | — |
 | 10 | 14 Dec 2026 | Firebase | Lost-and-found with Auth + Firestore | **Milestone 2** (Fri 18 Dec 2026) |
 | 11 | 21 Dec 2026 | Device features | Photo, location, sensors | — |

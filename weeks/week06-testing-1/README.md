@@ -407,10 +407,11 @@ that no test runs, and write that test.
 
 ## How the exams check testing
 
-Part E of both exams asks you to write test cases for a given function,
-on paper. `../../syllabus/exams.md` has the exam blueprints, the one-page
-API reference sheet and a sample mid-exam paper with answers. Try the
-sample paper under exam conditions before the mid exam in week 8.
+The mid exam has multiple-choice questions on testing. Part E of the
+final exam asks you to write test cases for a given function, on paper.
+`../../syllabus/exams.md` has the exam blueprints, the one-page API
+reference sheet and sample questions with answers. Try the sample
+questions under exam conditions before the mid exam.
 
 ## Common mistakes
 

@@ -473,8 +473,8 @@ One TA checkpoint (Checkpoint A, after Task 6): the TAs also hold the Milestone 
 
 ## Before the next lecture
 
-- **Mid exam** next week — covers weeks 1–7, on paper
-  (blueprint and sample paper: `syllabus/exams.md`)
+- **Mid exam** next week — covers weeks 1–8, multiple choice, on paper
+  (blueprint and sample questions: `syllabus/exams.md`)
 - From week 8 the app runs on **Android or iOS only** — check that your emulator or phone works now
 - Read *Store key-value data on disk* and the `drift` *Getting started* page
   (docs.flutter.dev/cookbook/persistence · drift.simonbinder.eu)

@@ -56,7 +56,7 @@ On successful completion of this course you will be able to:
 | 5 | State management and app architecture (setState → Riverpod) | — | Refactor to Riverpod + feature-first |
 | 6 | Testing I: unit and widget tests, mocking, TDD | — | Unit, widget and provider tests for the notes feature; tests written first; one test for an untested branch |
 | 7 | Interactivity: gestures, drag & drop, forms, animations | 6 | Swipe-to-delete, reorder, validated forms |
-| 8 | Local persistence: JSON, shared_preferences, drift | 7 | Notes persist across restarts · **Mid exam** (weeks 1–7) |
+| 8 | Local persistence: JSON, shared_preferences, drift | 7 | Notes persist across restarts · **Mid exam** (weeks 1–8) |
 | 9 | Networking: REST, dio, repository pattern | — | Events feed CRUD against the course REST backend |
 | 10 | Firebase: Auth, Firestore, security rules, emulators | 8 | Lost-and-found with auth and real-time updates |
 | 11 | Device features: sensors, camera, location, permissions | — | Photo + location on posts; shake-to-refresh |
@@ -71,15 +71,16 @@ course outcome to its assessment: `coverage-matrix.md`.
 
 | Component | Weight | When |
 |---|---|---|
-| Mid exam | 30 % | Week 8 — covers weeks 1–7 |
+| Mid exam | 30 % | Week 8 — covers weeks 1–8; multiple choice |
 | Group project | 30 % | Proposal 8 Nov · M1 27 Nov · M2 18 Dec · Submission 30 Dec · Presentations 4 and 5 Jan |
 | Final exam | 40 % | Exam period — covers weeks 1–14, including week 8 |
 
 Both exams are on paper and closed book, with a one-page API reference
-sheet. [`exams.md`](exams.md) has the blueprint for each exam, the
-reference sheet and a sample paper with answers.
+sheet. The mid exam has 30 multiple-choice questions; the final exam is a
+written paper. [`exams.md`](exams.md) has the blueprint for each exam, the
+reference sheet and sample questions with answers.
 
-**Week 8 is examined in the final exam, not in the mid exam.**
+**Week 8 is examined in both the mid exam and the final exam.**
 
 **Lab work is individual and formative.** Each lab has two TA-signed
 checkpoints and ends with a short supervised exit task, done without an

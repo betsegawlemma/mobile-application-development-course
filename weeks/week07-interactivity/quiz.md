@@ -2,7 +2,7 @@
 
 Answer on paper, without running code and before you open the answers or
 any tool. Then open each answer to check. Item 13 is marked as an
-exam-style question: it has the form of the writing part of the exams
+exam-style question: it has the form of the writing part of the final exam
 (`syllabus/exams.md`).
 
 **1.** Why is a single tap on a `GestureDetector` that also has

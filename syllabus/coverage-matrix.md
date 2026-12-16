@@ -7,7 +7,7 @@ industry topics follow.
 
 | Outline item | Week | Where |
 |---|---|---|
-| Introducing Flutter | 1 | notes §1 "Why mobile, and why Flutter"; slides 4–8; comparing native, web and cross-platform is named in mid exam part A |
+| Introducing Flutter | 1 | notes §1 "Why mobile, and why Flutter"; slides 4–8; comparing native, web and cross-platform is named in final exam part A |
 | Defining widgets and elements | 1, 2 | week 1 notes §2 "How Flutter draws pixels"; week 2 notes §4 "The three trees" (moved from week 1) |
 | Understanding widget lifecycle events | 2 | notes §4; `LifecycleLogger` in the lab |
 | The StatelessWidget and StatefulWidget lifecycle | 2 | notes §4 table and state diagram; lab task 2 (decide stateless or stateful for each widget, defended at Checkpoint A), task 3 |
@@ -143,7 +143,7 @@ industry topics follow.
 
 | Outline requirement | Where |
 |---|---|
-| Mid exam 30 % | week 8; covers weeks 1–7 (`syllabus/exams.md`) |
+| Mid exam 30 % | week 8; covers weeks 1–8, multiple choice (`syllabus/exams.md`) |
 | Project 30 % | `project/` — proposal, two milestones, submission, presentation |
 | Final exam 40 % | examination period; covers weeks 1–14, including week 8 (`syllabus/exams.md`) |
 | Groups of four, registered with `project.yaml` in the group repository and a form | `project/README.md`, `project/project-template.yaml`, `project/proposal-template.md` |
@@ -152,17 +152,17 @@ industry topics follow.
 
 Which assessment gives evidence for each course learning outcome (CLO).
 The outcomes are listed in `syllabus.md`. "Exam part" refers to the
-blueprints in `exams.md` (mid parts A–E, final parts A–F). "Lab" means
+blueprints in `exams.md` (the mid exam is multiple choice; final parts A–F). "Lab" means
 the TA checkpoints and the supervised exit task.
 
 | CLO | Weeks taught | Lab evidence | Project evidence | Exam part |
 |---|---|---|---|---|
-| 1 Explain the platform and Flutter's architecture | 1, 2 | labs 1–2 checkpoints; exit tasks 1–2 | presentation answers | mid A, B; final A |
-| 2 Write idiomatic, null-safe Dart | 1, 2 | labs 1–2 exercises (AI level 0–1); exit tasks 1–2 | all code; oral check | mid B, D; final B, D |
-| 3 Build adaptive interfaces | 3, 4, 7 | labs 3, 4, 7; "Your own design" tasks | M1 screens; final Functionality, User experience | mid B, C, D; final F |
-| 4 Structure an app with feature-first architecture and Riverpod | 5 (used to 14) | lab 5; exit task 5 | M1 structure; final Architecture; oral check "Place" question | mid A, C, D; final C, D |
-| 5 Test at every level, run tests in CI, and measure performance with Flutter DevTools | 6, 7, 12 (tests in most labs) | lab 6 test-first task; student-written tests in labs 2, 4, 5, 7, 9–11, 13; lab 12 DevTools task | M1 and M2 tests; final Testing (60 % line coverage, CI green) | mid E; final E |
-| 6 Integrate local storage, a REST service and Firebase | 8, 9, 10 | labs 8–10; rules tests in lab 10 | M2 data; final Data and backend | final B, C, D, F |
+| 1 Explain the platform and Flutter's architecture | 1, 2 | labs 1–2 checkpoints; exit tasks 1–2 | presentation answers | mid (multiple choice); final A |
+| 2 Write idiomatic, null-safe Dart | 1, 2 | labs 1–2 exercises (AI level 0–1); exit tasks 1–2 | all code; oral check | mid (multiple choice); final B, D |
+| 3 Build adaptive interfaces | 3, 4, 7 | labs 3, 4, 7; "Your own design" tasks | M1 screens; final Functionality, User experience | mid (multiple choice); final F |
+| 4 Structure an app with feature-first architecture and Riverpod | 5 (used to 14) | lab 5; exit task 5 | M1 structure; final Architecture; oral check "Place" question | mid (multiple choice); final C, D |
+| 5 Test at every level, run tests in CI, and measure performance with Flutter DevTools | 6, 7, 12 (tests in most labs) | lab 6 test-first task; student-written tests in labs 2, 4, 5, 7, 9–11, 13; lab 12 DevTools task | M1 and M2 tests; final Testing (60 % line coverage, CI green) | mid (multiple choice); final E |
+| 6 Integrate local storage, a REST service and Firebase | 8, 9, 10 | labs 8–10; rules tests in lab 10 | M2 data; final Data and backend | mid (multiple choice); final B, C, D, F |
 | 7 Use sensors, camera and location with correct permission handling | 11 | lab 11 | final "Device feature" | final C, F |
 | 8 Use AI assistants responsibly and design AI features | 1, 3, 6, 9, 13 | week 1 verification task; seeded faulty answers in labs 3, 6, 9; lab 13 `AI_FEATURE.md` | `AI_USAGE.md` (Documentation); final "AI feature" | final A, F |
 | 9 Release an app with flavours, accessibility and localisation | 3, 14 | lab 14 (translation compared with a machine version; fallback test first; TalkBack audit and `PRIVACY.md` on the project); exit task 14 | M2 release and accessibility checklist; final Release (flavours and signed build), User experience | final F |

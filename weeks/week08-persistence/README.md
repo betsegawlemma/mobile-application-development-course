@@ -8,8 +8,8 @@ Added: `shared_preferences`, and `drift` (SQLite) with migrations.
 **Lab:** [lab/README.md](lab/README.md) · **Quiz:** [quiz.md](quiz.md)
 
 This is the **mid-exam week**; the lab is shorter than usual. The mid
-exam covers weeks 1–7. This week's material is examined in the final
-exam (see [`syllabus/exams.md`](../../syllabus/exams.md)).
+exam covers weeks 1–8, so this week's material is examined in the mid
+exam and in the final exam (see [`syllabus/exams.md`](../../syllabus/exams.md)).
 
 ## Learning outcomes
 

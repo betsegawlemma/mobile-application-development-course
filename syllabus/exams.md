@@ -2,10 +2,10 @@
 
 The two exams make up 70 % of your course mark. This page tells you what
 they cover, what kinds of question they contain, and what you may bring.
-It also contains a sample mid-exam paper and a sample final-exam design
-question, both with answers. Practise them under exam conditions: on
-paper, without notes, without a computer and without an assistant, and
-only then read the answers.
+It also contains sample mid-exam questions, sample written questions for
+the final exam and a sample final-exam design question, all with answers.
+Practise them under exam conditions: on paper, without notes, without a
+computer and without an assistant, and only then read the answers.
 
 ## Rules for both exams
 
@@ -14,29 +14,31 @@ only then read the answers.
   do not need to memorise exact names and signatures. The exam checks
   whether you can **read, reason about and write** code, not whether you
   remember spelling.
-- Answer in English. You may write a single Amharic word in brackets when
-  you do not know the English word.
-- Short code answers are marked on meaning. A missing semicolon or a small
+- In written answers (final exam), use English. You may write a single
+  Amharic word in brackets when you do not know the English word.
+- Short code answers (final exam) are marked on meaning. A missing semicolon or a small
   spelling slip costs nothing if the intent is clear.
 
 ## Mid exam (week 8, 30 %)
 
-**Covers weeks 1–7.** Week 8 (local persistence) is **not** in the mid
-exam; it is examined in the final exam.
+**Covers weeks 1–8**, including week 8 (local persistence).
 
-| Part | Item type | What it checks | Course outcomes | Share |
-|---|---|---|---|---|
-| A | Explain a concept in two or three sentences | native, web and cross-platform approaches compared; widget, element and render object; lifecycle; ephemeral and app state; `watch` and `read` | 1, 4 | 20 % |
-| B | Read the code and predict the output or the screen | Dart async order, null safety, layout constraints, rebuilds | 1, 2, 3 | 25 % |
-| C | Find the error and correct it | a layout error, a route, a provider used wrongly, a key | 3, 4 | 20 % |
-| D | Complete the code (fill the blanks, or put given lines in order) | a notifier method, a form validator, a widget | 2, 3, 4 | 20 % |
-| E | Write two test cases for a given function | unit or widget test with `expect` | 5 | 15 % |
+- **30 multiple-choice questions**, 1 mark each. Answer all of them.
+- Each question has four choices, A to D. Exactly one is correct.
+- You mark your answers on an answer sheet. Only the answer sheet is
+  marked. A question with two filled circles earns no mark.
+- No marks are taken off for a wrong answer.
+
+There are 3 or 4 questions on each week. Many questions show code and ask
+what it prints, what appears on the screen, or what is wrong with it.
+Others ask which choice, test or design is correct for a situation. The
+questions check course outcomes 1 to 6.
 
 ## Final exam (exam period, 40 %)
 
-**Covers weeks 1–14**, including week 8. It uses the same item types as
-the mid exam and adds design questions, in which you choose between
-options and justify the choice.
+**Covers weeks 1–14**, including week 8. It is a written paper. It
+includes design questions, in which you choose between options and
+justify the choice.
 
 | Part | Item type | What it checks | Course outcomes | Share |
 |---|---|---|---|---|
@@ -54,7 +56,8 @@ each outcome.
 ## How to prepare
 
 - Do each weekly quiz **before** you open its answers. Each quiz has one
-  item marked "Exam-style question".
+  item marked "Exam-style question". It shows the style of the written
+  exam; the reasoning it practises also helps in the mid exam.
 - Redo the exit task of each lab on paper.
 - Trace code by hand: write down each value as the program runs.
 - For design questions, practise naming **two** options and one reason
@@ -64,8 +67,8 @@ each outcome.
 
 ## API reference sheet
 
-You receive this page in both exams. The final exam adds the second
-column.
+You receive this page in both exams. The mid exam uses the first column.
+The final exam adds the second column.
 
 <table>
 <tr><td valign="top">
@@ -112,10 +115,6 @@ column.
 - `find.text`, `find.byType`, `find.byKey`, `findsOneWidget`,
   `findsNothing`
 
-</td><td valign="top">
-
-**Final exam only**
-
 **Persistence**
 - `jsonEncode`, `jsonDecode`, `fromJson`, `toJson`
 - `SharedPreferences.getInstance()`, `getString`, `setString`,
@@ -124,6 +123,10 @@ column.
   `insertOnConflictUpdate`, `delete(...).go()`, `schemaVersion`,
   `MigrationStrategy`
 - `FutureBuilder`, `snapshot.hasData`, `snapshot.hasError`
+
+</td><td valign="top">
+
+**Final exam only**
 
 **Networking**
 - dio: `get`, `post`, `put`, `delete`, `queryParameters`,
@@ -157,10 +160,30 @@ column.
 
 ---
 
-## Sample mid-exam paper
+## Sample mid-exam questions
 
-The real paper has the same parts, in the same order, with different
-code.
+The real paper has 30 questions of this kind, with different content.
+
+**S1.** What does `print(7 ~/ 2);` print?
+
+A. `3.5`  B. `4`  C. `3`  D. `2`
+
+**S2.** Which call removes the top screen from the navigator?
+
+A. `Navigator.push`  B. `Navigator.pop`  C. `Navigator.pushNamed`  D. `Navigator.of`
+
+**S3.** A widget test has just tapped a button that calls `setState`.
+Which call builds the next frame?
+
+A. `tester.pump()`  B. `tester.tap()`  C. `find.text()`  D. `expect()`
+
+**Answers:** S1 C, S2 B, S3 A.
+
+---
+
+## Sample written questions (final exam, Parts A–E)
+
+These questions show the written item types of the final exam.
 
 ### Part A — Explain (20 %)
 
@@ -288,7 +311,7 @@ Write **two** `test` cases with `expect`. Choose cases that would catch
 two *different* mistakes, and say in one line which mistake each one
 catches.
 
-### Answers to the sample mid-exam paper
+### Answers to the sample written questions
 
 **A1.** A `StatelessWidget` is described completely by its constructor
 arguments and cannot change by itself. A `StatefulWidget` has a `State`

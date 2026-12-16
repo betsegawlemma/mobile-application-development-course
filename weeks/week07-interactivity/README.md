@@ -501,8 +501,8 @@ review. The lab implements all three.
 
 ## Before the next lecture
 
-- The **mid exam** is in week 8. It covers weeks 1–7, on paper (see
-  `syllabus/exams.md` for the blueprint and the sample paper). Week 8 is
+- The **mid exam** is in week 8. It covers weeks 1–8, on paper, with
+  multiple-choice questions (see `syllabus/exams.md`). Week 8 is also
   examined in the final exam.
 - From week 8 the app runs on **Android or iOS only**: the database
   package (`drift`) uses `dart:ffi`, which does not work on the web.
