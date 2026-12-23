@@ -15,8 +15,7 @@ Labs are where you learn. Attendance at labs is expected.
   Your lab is collected from GitHub at the start of the next lab; the
   date of a commit does not count, only what is on GitHub. A required
   task without a commit costs 1 of the lab's 10 rubric points.
-- **Two TA-signed checkpoints per lab** (one in weeks 7 and 11, when
-  TAs hold the milestone oral checks). At each one the TA records one of
+- **Two TA-signed checkpoints per lab** (one in weeks 7 and 11). At each one the TA records one of
   three levels — *Not yet*, *Working*, or *Can explain and change it* —
   and writes one "Next step" line that you can read. Steps marked
   "Self-check" are for you and a neighbour; no TA signs them.
@@ -79,7 +78,8 @@ Exit tasks, quizzes and exams are always level 0.
    yourself?* Each project milestone and the final submission include an
    `AI_USAGE.md` (template in `../project/AI_USAGE-template.md`).
 2. **Understand.** You must be able to explain any code you submit. TA
-   checkpoints in labs and individual oral checks at milestones test this.
+   checkpoints in labs and individual oral checks, held after the final
+   project submission, test this.
    If you cannot explain code you submitted, that part earns no credit,
    and you get a second check within one week. In a check you may answer
    by tracing or changing the code on screen, not only by speaking, and

@@ -20,8 +20,7 @@ yourself from an interface only.
   level 1: writing a test first and predicting what the app does are the
   skills that the exit task and the final exam check without an
   assistant.
-- **One checkpoint.** The TAs hold the Milestone 2 oral checks in this
-  lab, so there is only one checkpoint signed by a TA (**Checkpoint A**,
+- **One checkpoint.** There is only one checkpoint signed by a TA (**Checkpoint A**,
   after Task 6). Steps called **Self-check** are for you and your
   neighbour. At Checkpoint A the TA points at one line of your code and
   asks what happens if you remove it or change it. Predict first, then

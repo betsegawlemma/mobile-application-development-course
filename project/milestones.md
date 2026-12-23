@@ -1,8 +1,8 @@
 # Project milestones
 
 Each milestone is a Git tag in the group repository plus a `MILESTONE.md`
-in the repository root. A TA reviews the tagged commit and holds an
-**individual oral check** with each member in the following lab (see
+in the repository root. A TA reviews the tagged commit. The **individual
+oral check** of each member is held after the final submission (see
 below).
 
 Every `MILESTONE.md` contains:
@@ -72,8 +72,13 @@ The milestone also includes an `AI_USAGE.md` (template in
 
 ## Individual oral check
 
-At each milestone and at the final submission, the TA checks every member
-separately, in the lab after the deadline.
+The oral checks of Milestone 1, Milestone 2 and the final submission are
+all held **after the final project submission**, as **online questions**
+instead of a spoken check in the lab. The instructor announces the date and
+the rules. Milestone marks stay provisional until then.
+
+For each milestone and for the final submission, the TA checks every
+member separately.
 
 1. The TA picks one function or widget that the member did **not** list
    as their own work in `MILESTONE.md`.
